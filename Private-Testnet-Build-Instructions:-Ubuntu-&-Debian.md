@@ -3,7 +3,6 @@
 
 Dependency Build Instructions: Ubuntu & Debian. 
 
-​
 
 1. First, ensure you have build essentials installed:       
 
